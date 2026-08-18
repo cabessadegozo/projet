@@ -1,0 +1,1 @@
+Este arquivo apresenta uma Análise Exploratória de Dados  da base varejo.csv. O objetivo é transformar dados brutos em informações: verificar a qualidade da base, limpar os dados, calcular estatísticas e responder perguntas simples sobre compras e produtos.
